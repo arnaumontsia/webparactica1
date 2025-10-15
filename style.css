@@ -1,0 +1,110 @@
+body {
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  background: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+              url('afegits/hamburguesa.jpg') center/cover no-repeat;
+  color: #222;
+  margin: 0;
+}
+
+
+.barranav {
+    background-color: orange;
+    padding: 1rem;
+    font-size: 20px;
+    height: 10%;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.barranav ul {
+    justify-content: right;
+    text-align: right;
+    gap: 2rem;
+    margin-right: 10%;
+    display: flex;
+    list-style: none;
+}
+
+.barranav .a_logo {
+    justify-content: left;
+    margin-left: 10%;
+    height: 9%;
+    width: auto;
+}
+
+.barranav ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    margin-top: 6%;  
+}
+
+.logo img{
+    height: auto;
+    width: 350px;
+}
+
+h1{
+    color: orange;
+    font-weight: bold;
+}
+
+.sobnos {
+    margin: 10%;
+    margin-top: 5%;
+}
+
+.descrip{
+    text-align: justify;
+}
+
+.titol_sb {
+    margin-bottom: 0%;
+}
+
+.flex {
+    display: flex;
+}
+
+.sobnos .menjars {
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+.sobnos .menjars ul {
+    list-style: circle;
+}
+
+.sobnos .menjars .preg {
+    font-size: large;
+    font-weight: 900;
+}
+
+.carta {
+    margin: 10%;
+    margin-top: -10%;
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.llista_bocata{
+    justify-content: center;
+}
+
+.llista_hambur{
+    justify-content: left;
+}
+
+.carta .flex {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start; 
+    gap: 2rem;
+}
